@@ -1,0 +1,11 @@
+C:\Users\gabri\source\repos\Seminarioc#\Seminarioc#\bin\Debug\Seminarioc#.exe.config
+C:\Users\gabri\source\repos\Seminarioc#\Seminarioc#\bin\Debug\Seminarioc#.exe
+C:\Users\gabri\source\repos\Seminarioc#\Seminarioc#\bin\Debug\Seminarioc#.pdb
+C:\Users\gabri\source\repos\Seminarioc#\Seminarioc#\obj\Debug\Seminarioc#.csproj.AssemblyReference.cache
+C:\Users\gabri\source\repos\Seminarioc#\Seminarioc#\obj\Debug\Seminarioc_.Form1.resources
+C:\Users\gabri\source\repos\Seminarioc#\Seminarioc#\obj\Debug\Seminarioc_.Properties.Resources.resources
+C:\Users\gabri\source\repos\Seminarioc#\Seminarioc#\obj\Debug\Seminarioc#.csproj.GenerateResource.cache
+C:\Users\gabri\source\repos\Seminarioc#\Seminarioc#\obj\Debug\Seminarioc#.csproj.CoreCompileInputs.cache
+C:\Users\gabri\source\repos\Seminarioc#\Seminarioc#\obj\Debug\Seminarioc#.exe
+C:\Users\gabri\source\repos\Seminarioc#\Seminarioc#\obj\Debug\Seminarioc#.pdb
+C:\Users\gabri\source\repos\Seminarioc#\Seminarioc#\obj\Debug\Seminarioc_.logado.resources
